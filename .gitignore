@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+
+# Project specific
+host.key
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
